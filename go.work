@@ -1,0 +1,8 @@
+go 1.24.5
+
+toolchain go1.24.5
+
+use (
+	./main-service
+	./provider-service
+)
